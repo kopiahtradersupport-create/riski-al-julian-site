@@ -7,7 +7,7 @@ const sans = Manrope({ subsets: ["latin"], weight: ["400", "500", "600"], variab
 
 export const metadata: Metadata = {
   title: "Riski Al Julian — Trader, Technology Builder & Entrepreneur",
-  description: "Riski Al Julian: trader, technology builder, dan entrepreneur. FX Bot Store, Smart Business, Digital Development, dan KOPIAH TRADER.",
+  description: "Riski Al Julian: trader, technology builder, dan entrepreneur. FX Bot Store, Smart Business, dan Digital Development.",
   openGraph: { title: "Riski Al Julian — Trading the Markets. Building the Future.", images: ["/images/hero.jpg"], type: "website" },
 };
 export const viewport: Viewport = { themeColor: "#080A0F", viewportFit: "cover" };

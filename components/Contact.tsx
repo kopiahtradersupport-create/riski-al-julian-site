@@ -2,7 +2,7 @@ import { MessageCircle, Instagram, Music2 } from "lucide-react";
 import Reveal from "./Reveal";
 import { SITE, waLink } from "@/lib/config";
 
-const OPEN = ["Business Collaboration", "Technology Partnerships", "Custom EA Development", "Website & App Projects", "Digital Product Development", "Trading Community Collaboration"];
+const OPEN = ["Business Collaboration", "Technology Partnerships", "Custom EA Development", "Website & App Projects", "Digital Product Development"];
 
 export default function Contact() {
   const links = [

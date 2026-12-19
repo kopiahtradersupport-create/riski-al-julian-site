@@ -43,9 +43,7 @@ export default function Stack() {
           {PILLARS.map(({ no, name, headline, icon: Icon, text, skills }, i) => (
             <Reveal key={no} delay={i * 0.12} className="h-full">
               <article className="group relative flex h-full flex-col overflow-hidden rounded-[22px] border border-white/10 bg-gradient-to-b from-[#141923] to-panel p-8 transition duration-500 hover:-translate-y-2 hover:border-gold/60 hover:shadow-[0_0_70px_rgba(198,166,107,.14)]">
-                {/* glow */}
                 <div aria-hidden className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(198,166,107,.16),transparent_62%)] opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
-                {/* garis emas atas */}
                 <div aria-hidden className="absolute inset-x-0 top-0 h-px origin-left scale-x-[.25] bg-gradient-to-r from-gold to-transparent transition-transform duration-700 group-hover:scale-x-100" />
 
                 <div className="relative flex items-start justify-between">

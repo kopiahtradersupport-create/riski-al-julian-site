@@ -2,7 +2,6 @@ import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
 import Business from "@/components/Business";
-import Kopiah from "@/components/Kopiah";
 import Stack from "@/components/Stack";
 import Vision from "@/components/Vision";
 import Contact from "@/components/Contact";
@@ -18,7 +17,6 @@ export default function Home() {
         <Hero />
         <About />
         <Business />
-        <Kopiah />
         <Stack />
         <Vision />
         <Contact />

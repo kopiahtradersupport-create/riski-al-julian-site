@@ -2,7 +2,7 @@
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 
-const LINKS = [["About", "#about"], ["Business", "#business"], ["Kopiah Trader", "#kopiah"], ["Expertise", "#stack"], ["Contact", "#contact"]];
+const LINKS = [["About", "#about"], ["Business", "#business"], ["Expertise", "#stack"], ["Contact", "#contact"]];
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);

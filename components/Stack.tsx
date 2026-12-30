@@ -60,8 +60,7 @@ export default function Stack() {
                 <ul className="relative mt-8 flex-1 border-t border-white/10 pt-2">
                   {skills.map((s) => (
                     <li key={s} className="flex items-center gap-3 border-b border-white/5 py-3 text-[.95rem] last:border-0">
-                      <span aria-hidden className="h-1.5 w-1.5 shrink-0 rotate-45 bg-gold/70" />
-                      {s}
+                      <span aria-hidden className="h-1.5 w-1.5 shrink-0 rotate-45 bg-gold/70" />{s}
                     </li>
                   ))}
                 </ul>

@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import Image from "next/image";
 import { Menu, X } from "lucide-react";
 
 const LINKS = [["About", "#about"], ["Business", "#business"], ["Expertise", "#stack"], ["Contact", "#contact"]];
@@ -9,7 +10,10 @@ export default function Navbar() {
   return (
     <nav aria-label="Navigasi utama" className="sticky top-0 z-50 border-b border-white/5 bg-ink/75 backdrop-blur-xl">
       <div className="wrap flex h-[68px] items-center justify-between">
-        <a href="#hero" className="font-display text-xl font-semibold tracking-[.14em]">RISKI <span className="text-gold">AL JULIAN</span></a>
+        <a href="#hero" className="flex items-center gap-3" aria-label="R24 SKY — Riski Al Julian">
+          <Image src="/images/logo-r24sky.jpg" alt="Logo R24 SKY" width={900} height={522} priority className="h-12 w-auto mix-blend-screen" />
+          <span className="hidden border-l border-white/15 pl-3 font-display text-sm font-semibold uppercase tracking-[.28em] sm:block">Riski <span className="text-gold">Al Julian</span></span>
+        </a>
         <div className="hidden gap-8 text-sm text-muted md:flex">
           {LINKS.map(([l, h]) => <a key={h} href={h} className="transition-colors hover:text-gold">{l}</a>)}
         </div>

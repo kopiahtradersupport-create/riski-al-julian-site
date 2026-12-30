@@ -14,7 +14,8 @@ export default function Contact() {
     <section id="contact" className="section">
       <div className="wrap">
         <Reveal>
-          <h2 className="h2">Have an Idea? Let&apos;s Build It.</h2>
+          <p className="eyebrow mb-5">Contact &amp; Collaboration</p>
+          <h2 className="h2">Have an Idea? <span className="text-gold">Let&apos;s Build It.</span></h2>
           <ul className="my-8 max-w-[640px] gap-x-10 sm:columns-2">
             {OPEN.map((o) => <li key={o} className="break-inside-avoid border-b border-white/10 py-2.5 text-[.95rem]">{o}</li>)}
           </ul>

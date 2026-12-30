@@ -8,6 +8,7 @@ export const SITE = {
   tiktokHandle: "@.r24sky",
   fxBotStore: "https://fxbot-store.web.app/",
   smartBusiness: "https://smartbusiness-id.netlify.app/",
+  photoboothStudio: "https://www.photoboothstudio.web.id",
 } as const;
 
 export const waLink = (text = "Halo Riski, saya ingin berdiskusi.") =>

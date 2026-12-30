@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useRef } from "react";
 
-/** Garis chart emas yang bergerak pelan. Dimatikan jika reduced-motion. */
+/** Garis chart emas tipis yang bergerak pelan. Dimatikan jika reduced-motion. */
 export default function BackgroundCanvas() {
   const ref = useRef<HTMLCanvasElement>(null);
   useEffect(() => {
@@ -30,5 +30,5 @@ export default function BackgroundCanvas() {
     draw();
     return () => { cancelAnimationFrame(raf); removeEventListener("resize", resize); };
   }, []);
-  return <canvas ref={ref} aria-hidden className="pointer-events-none fixed inset-0 -z-10 opacity-50" />;
+  return <canvas ref={ref} aria-hidden className="pointer-events-none fixed inset-0 -z-10 opacity-60" />;
 }

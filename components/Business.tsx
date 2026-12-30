@@ -4,10 +4,12 @@ import Reveal from "./Reveal";
 import { BUSINESSES, type Business } from "@/lib/businesses";
 
 function Visual({ b }: { b: Business }) {
+  const contain = b.fit === "contain";
   return (
     <div className="relative aspect-[14/15] overflow-hidden border-b border-white/10 bg-ink">
-      <Image src={b.image} alt={b.imageAlt} fill quality={90} sizes="(max-width:1024px) 100vw, 380px"
-        className="object-cover object-top transition duration-700 group-hover:scale-[1.03]" />
+      {contain && <Image src={b.image} alt="" aria-hidden fill sizes="560px" className="scale-125 object-cover opacity-40 blur-2xl" />}
+      <Image src={b.image} alt={b.imageAlt} fill quality={90} sizes="(max-width:768px) 100vw, 560px"
+        className={`transition duration-700 group-hover:scale-[1.03] ${contain ? "object-contain" : "object-cover object-top"}`} />
     </div>
   );
 }
@@ -17,25 +19,25 @@ export default function BusinessSection() {
     <section id="business" className="section">
       <div className="wrap">
         <Reveal className="mx-auto max-w-3xl text-center">
-          <p className="mb-5 text-xs font-semibold uppercase tracking-[.3em] text-gold">My Business Ecosystem</p>
+          <p className="eyebrow mb-5">My Business Ecosystem</p>
           <h2 className="h2">More Than Skills. Real Businesses.</h2>
           <p className="mt-6 text-muted">From financial markets to digital products, I build and develop businesses by combining trading knowledge, technology, and innovation.</p>
         </Reveal>
 
-        <div className="mt-16 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-16 grid gap-6 md:grid-cols-2">
           {BUSINESSES.map((b, i) => {
             const external = b.cta.href.startsWith("http");
             return (
-              <Reveal key={b.no} delay={i * 0.1} className="h-full">
+              <Reveal key={b.no} delay={(i % 2) * 0.1} className="h-full">
                 <article className="group relative flex h-full flex-col overflow-hidden rounded-[22px] border border-white/10 bg-gradient-to-b from-[#141923] to-panel transition duration-500 hover:-translate-y-1.5 hover:border-gold/60 hover:shadow-[0_0_70px_rgba(198,166,107,.14)]">
                   <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 z-20 h-px origin-left scale-x-[.25] bg-gradient-to-r from-gold to-transparent transition-transform duration-700 group-hover:scale-x-100" />
                   <Visual b={b} />
-                  <div className="flex flex-1 flex-col p-7">
+                  <div className="flex flex-1 flex-col p-7 md:p-8">
                     <div className="flex items-baseline gap-4">
                       <span className="font-display text-5xl leading-none text-gold/30 transition-colors duration-500 group-hover:text-gold">{b.no}</span>
-                      <p className="text-xs font-semibold uppercase tracking-[.26em] text-gold">{b.category}</p>
+                      <p className="eyebrow !tracking-[.24em]">{b.category}</p>
                     </div>
-                    <h3 className="mt-4 font-display text-3xl font-medium leading-tight">{b.name}</h3>
+                    <h3 className="mt-4 font-display text-3xl font-medium leading-tight md:text-4xl">{b.name}</h3>
                     <p className="mt-3 text-[.95rem] text-muted">{b.description}</p>
 
                     {b.note && (

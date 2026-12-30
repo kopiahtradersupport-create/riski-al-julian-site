@@ -6,13 +6,14 @@ export default function Hero() {
     <section id="hero" className="section flex min-h-[calc(100vh-68px)] items-center !py-14">
       <div className="wrap grid items-center gap-12 md:grid-cols-[1.15fr_.85fr]">
         <div className="order-2 md:order-1">
-          <Reveal>
+          <Reveal><p className="eyebrow mb-6">R24 SKY · Riski Al Julian</p></Reveal>
+          <Reveal delay={0.05}>
             <h1 className="font-display text-5xl font-medium leading-[1.02] tracking-tight sm:text-7xl lg:text-[6.2rem]">
               Trading the markets.<em className="block text-gold">Building the future.</em>
             </h1>
           </Reveal>
           <Reveal delay={0.15}><p className="my-7 max-w-[520px] text-muted">Saya Riski Al Julian. Trader, technology builder, dan entrepreneur yang membangun bisnis dengan menggabungkan market knowledge, teknologi, dan inovasi.</p></Reveal>
-          <Reveal delay={0.2}><p className="mb-6 max-w-[520px] font-display text-xl italic text-gold md:text-2xl">Building Businesses. Engineering Technology. Exploring Markets.</p></Reveal>
+          <Reveal delay={0.2}><p className="mb-6 max-w-[660px] font-display text-xl italic text-gold md:text-2xl">Building Businesses. Engineering Technology. Exploring Markets.</p></Reveal>
           <Reveal delay={0.25}>
             <ul className="mb-9 flex flex-wrap gap-2.5 text-xs">
               {["Trader", "Technology Builder", "Entrepreneur"].map((t) => <li key={t} className="rounded-full border border-gold/25 bg-panel/60 px-4 py-1.5">{t}</li>)}

@@ -10,7 +10,7 @@ Butuh Node.js 18.17 atau lebih baru.
 
 ## Mengubah isi
 - `lib/config.ts` — WhatsApp, Instagram, dan link bisnis.
-- `lib/businesses.ts` — kartu bisnis dan poster (file gambar di `public/images/business/`).
+- `lib/businesses.ts` — kartu bisnis dan poster (termasuk Photobooth Studio) (file gambar di `public/images/business/`).
 - `public/images/` — foto hero dan foto About.
 
 ## Deploy

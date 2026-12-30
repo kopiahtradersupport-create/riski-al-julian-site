@@ -9,6 +9,7 @@ export interface Business {
   note?: { label: string; text: string };
   image: string; // file lokal di /public
   imageAlt: string;
+  fit?: "cover" | "contain"; // contain = poster landscape ditampilkan utuh
   cta: { label: string; href: string };
 }
 
@@ -36,6 +37,17 @@ export const BUSINESSES: Business[] = [
   },
   {
     no: "03",
+    category: "Digital Experience",
+    name: "Photobooth Studio",
+    description: "An online photobooth experience to capture, customize, and create beautiful memories — anytime, anywhere.",
+    focus: ["Online Photobooth Experience", "Customizable with Fun Effects", "High Quality HD Photos", "Easy Sharing to Your Device"],
+    image: "/images/business/photobooth-studio.jpg",
+    imageAlt: "Poster Photobooth Studio: Capture Your Moments, Create Your Memories",
+    fit: "contain",
+    cta: { label: "Visit Photobooth Studio", href: SITE.photoboothStudio },
+  },
+  {
+    no: "04",
     category: "Digital Development",
     name: "Website & Application Development",
     description: "Professional digital solutions focused on building modern websites, web applications, Android applications, dashboards, and custom software solutions.",

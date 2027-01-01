@@ -11,7 +11,7 @@ export default function Navbar() {
     <nav aria-label="Navigasi utama" className="sticky top-0 z-50 border-b border-white/5 bg-ink/75 backdrop-blur-xl">
       <div className="wrap flex h-[68px] items-center justify-between">
         <a href="#hero" className="flex items-center gap-3" aria-label="R24 SKY — Riski Al Julian">
-          <Image src="/images/logo-r24sky.jpg" alt="Logo R24 SKY" width={900} height={522} priority className="h-12 w-auto mix-blend-screen" />
+          <Image src="/images/logo-r24sky.png" alt="Logo R24 SKY" width={600} height={348} priority className="h-12 w-auto" />
           <span className="hidden border-l border-white/15 pl-3 font-display text-sm font-semibold uppercase tracking-[.28em] sm:block">Riski <span className="text-gold">Al Julian</span></span>
         </a>
         <div className="hidden gap-8 text-sm text-muted md:flex">

@@ -6,13 +6,13 @@ export default function About() {
     <section id="about" className="section">
       <div className="wrap grid items-center gap-14 md:grid-cols-[1.05fr_.95fr]">
         {/* Dua foto ditampilkan utuh (rasio asli 3:4), tidak dipotong */}
-        <div className="mx-auto grid w-full max-w-[540px] grid-cols-2 gap-4">
+        <div className="mx-auto grid w-full max-w-[540px] grid-cols-2 gap-3 sm:gap-4">
           <Reveal>
-            <Image src="/images/about.jpg" alt="Potret Riski Al Julian mengenakan setelan hitam" width={900} height={1200} sizes="(max-width:768px) 45vw, 260px"
+            <Image src="/images/about.jpg" alt="Potret Riski Al Julian mengenakan setelan hitam" width={665} height={887} sizes="(max-width:768px) 45vw, 260px"
               className="h-auto w-full rounded-2xl border border-gold/25 shadow-[0_30px_90px_rgba(198,166,107,.12)]" />
           </Reveal>
-          <Reveal delay={0.12} className="mt-12">
-            <Image src="/images/about-2.jpg" alt="Riski Al Julian menoleh ke samping di depan dinding abu-abu" width={900} height={1200} sizes="(max-width:768px) 45vw, 260px"
+          <Reveal delay={0.12} className="md:mt-12">
+            <Image src="/images/about-2.jpg" alt="Riski Al Julian menoleh ke samping di depan dinding abu-abu" width={675} height={900} sizes="(max-width:768px) 45vw, 260px"
               className="h-auto w-full rounded-2xl border border-gold/25 shadow-[0_30px_90px_rgba(198,166,107,.12)]" />
           </Reveal>
         </div>
